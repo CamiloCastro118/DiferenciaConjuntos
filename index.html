@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diferencia de Conjuntos (A - B)</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <main class="container">
+    <h1>DIFERENCIA <span>DE</span> CONJUNTOS</h1>
+    <h2>(A - B)</h2>
+
+    <section class="controls">
+      <div class="input-group">
+        <label for="setA">Conjunto A (separados por comas)</label>
+        <textarea id="setA" rows="2">1,2,3,4,5</textarea>
+      </div>
+      <div class="input-group">
+        <label for="setB">Conjunto B (separados por comas)</label>
+        <textarea id="setB" rows="2">4,5,6</textarea>
+      </div>
+      <div class="buttons">
+        <button id="btnShow">Mostrar Diferencia</button>
+        <button id="btnClear" class="muted">Limpiar</button>
+      </div>
+    </section>
+
+    <canvas id="venn" width="640" height="360" aria-label="Diagrama de Venn"></canvas>
+
+    <div id="result" class="result" aria-live="polite"></div>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

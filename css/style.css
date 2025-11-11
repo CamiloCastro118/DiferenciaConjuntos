@@ -1,0 +1,55 @@
+/* Estilos principales basados en el HTML original, movidos a CSS externo */
+:root{
+  --bg: #fdfdfd;
+  --text: #1f2937;
+  --blue: #416ecfff;
+  --orange: #b8473f;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body {
+  margin:0;
+  background-color:var(--bg);
+  /* fondo punteado: punto mas grande */
+  background-image: radial-gradient(#e6e6e6 2px, transparent 2px);
+  background-size: 22px 22px;
+  font-family: "Poppins", sans-serif;
+  color:var(--text);
+  display:flex;
+  align-items:flex-start;
+  justify-content:center;
+  padding:28px;
+}
+.container{
+  width:100%;
+  max-width:960px;
+  text-align:center;
+}
+h1{
+  font-size:2.6rem;
+  letter-spacing:2px;
+  color:var(--blue);
+  text-shadow:2px 2px 0 #00000010;
+  margin:0 0 6px;
+}
+h1 span{color:var(--orange)}
+h2{font-weight:600;color:#374151;margin:6px 0 18px}
+.sub{margin-top:0;color:#6b7280}
+.controls{display:flex;gap:14px;align-items:flex-start;justify-content:center;margin-bottom:18px;flex-wrap:wrap}
+.input-group{min-width:220px;max-width:420px;text-align:left}
+label{display:block;font-weight:600;margin-bottom:6px}
+textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #e6e6e6;font-size:0.95rem;resize:vertical}
+.buttons{display:flex;flex-direction:column;gap:8px;justify-content:center}
+button{margin-top:0;background:#86efac;border:none;padding:10px 16px;font-size:1rem;border-radius:10px;cursor:pointer;transition:0.2s}
+button:hover{background:#4ade80}
+button.muted{background:#e5e7eb;color:#111}
+canvas{display:block;margin:14px auto;background:#fefefe;border-radius:8px;box-shadow:0 6px 18px rgba(2,6,23,0.06)}
+.result{margin-top:12px;font-weight:600;color:#111}
+
+@media (max-width:640px){
+  .controls{flex-direction:column;align-items:stretch}
+  h1{font-size:1.8rem}
+}
+
+
+
